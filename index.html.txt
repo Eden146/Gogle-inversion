@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Gogle Inversion</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    input, button {
+      padding: 10px;
+      font-size: 16px;
+    }
+    #resultat {
+      margin-top: 20px;
+      font-weight: bold;
+      font-size: 20px;
+      color: #ff0000;
+    }
+    .explication {
+      margin-top: 30px;
+      color: gray;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Gogle Inversion</h1>
+  <input type="text" id="texte" placeholder="Tape ton texte ici">
+  <button onclick="inverserTexte()">Inverser</button>
+  <div id="resultat"></div>
+  <p class="explication">(Pour inverser les mots ou phrases)</p>
+  <script>
+    function inverserTexte() {
+      const texte = document.getElementById('texte').value;
+      const inverse = texte.split('').reverse().join('');
+      document.getElementById('resultat').textContent = inverse;
+    }
+  </script>
+</body>
+</html>
